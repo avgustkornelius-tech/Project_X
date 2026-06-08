@@ -1,0 +1,6 @@
+.venv /
+__pycache__?
+*.log
+*.рус
+secret.txt
+.env
